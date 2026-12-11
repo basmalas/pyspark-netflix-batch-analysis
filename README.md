@@ -8,8 +8,6 @@ A PySpark batch processing project that analyzes Netflix's content library using
 
 This project loads the Netflix titles dataset into PySpark, processes it in batches by content type (Movies vs TV Shows), runs SQL-based analytics, generates visualizations, and saves results.
 
-```
-
 ---
 
 ## Tech Stack
